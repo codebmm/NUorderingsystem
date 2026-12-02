@@ -1,0 +1,8 @@
+com.nacianceno.nuorderingsystem.app-pngs-0 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\build\generated\res\pngs\debug
+com.nacianceno.nuorderingsystem.app-updated_navigation_xml-1 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\build\generated\updated_navigation_xml\debug
+com.nacianceno.nuorderingsystem.app-packageDebugResources-2 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.nacianceno.nuorderingsystem.app-packageDebugResources-3 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.nacianceno.nuorderingsystem.app-debug-4 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.nacianceno.nuorderingsystem.app-debug-5 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\src\debug\res
+com.nacianceno.nuorderingsystem.app-main-6 C:\Users\NU\AndroidStudioProjects\NUorderingsystem\app\src\main\res
+gradleHome-0 C:\Users\NU\.gradle
